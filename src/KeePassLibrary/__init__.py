@@ -31,7 +31,7 @@ class KeePassLibrary(DynamicCore):
     https://keepass.info/help/kb/kdbx_4.html
 
     Example:
-    | `Load Keepass Database` | Database.kdbx | Database.key | #Load a Keepass database named Database.kdbx using the keyfile Database.key |
+    | `Open Keepass Database` | Database.kdbx | Database.key | # Open a Keepass database named Database.kdbx using the keyfile Database.key |
 
     = Entries and Groups =
 
